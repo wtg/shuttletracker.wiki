@@ -1,0 +1,29 @@
+## Diagram
+
+[diagram here]
+
+## Tables
+
+### locations
+[column info here]
+
+### messages
+[column info here]
+
+### route_schedules
+[column info here]
+
+### routes
+[column info here]
+
+### routes_stops
+[column info here]
+
+### stops
+[column info here]
+
+### users
+[column info here]
+
+### vehicles
+[column info here]
