@@ -8,13 +8,23 @@
 [column info here]
 
 ### messages
-[column info here]
+* id: An identification number associated with each message
+* message: The contents of the message displayed to users within Shuttle Tracker
+* enabled: A boolean dictating whether or not the message should be shown to users
+* created: The date/time the message was originally created
+* updated: The date/time the message was last changed
 
 ### route_schedules
 [column info here]
 
 ### routes
-[column info here]
+* id: An identification number associated with each route
+* name: The name of the route seen by users with Shuttle Tracker
+* created: The date/time the route was originally created
+* enabled: A boolean dictating whether or not the route is visible/utilized by Shuttle Tracker
+* width: The width of the route line on the map shown within Shuttle Tracker
+* color: The color of the route line on the map, represented as a hexadecimal color code
+* points: An array of coordinates used to represent the route on the map, where each entry in the array is a tuple containing the latitude,longitude of the coordinate (example: [(40.1,33.0),(40.3,33.0),(30.3,33.2)] )
 
 ### routes_stops
 [column info here]
@@ -27,9 +37,9 @@
 * username: The username used by the admin to login and access the administration panel
 
 ### vehicles
-* id: An identification number associated with each vehicle being tracked by Shuttle Tracker
+* id: An identification number associated with each vehicle being tracked
 * name: The name of the vehicle seen by users within Shuttle Tracker
 * created: The date/time the vehicle was added to Shuttle Tracker
-* updated: The date/time the vehicle was last updated within Shuttle Tracker
-* enabled: A boolean dictating whether or not a vehicle should be shown/tracked by Shuttle Tracker
+* updated: The date/time the vehicle's attributes were last changed
+* enabled: A boolean dictating whether or not the vehicle should be shown/tracked by Shuttle Tracker
 * tracker_id: An identification number associated with the tracker installed within each vehicle
