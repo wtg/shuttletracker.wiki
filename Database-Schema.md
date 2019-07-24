@@ -23,7 +23,8 @@
 [column info here]
 
 ### users
-[column info here]
+* id: An identification number associated with each admin user registered with Shuttle Tracker, represented as an integer
+* username: The username used by the admin to login and access the administration panel, represented as a varchar/string
 
 ### vehicles
 [column info here]
