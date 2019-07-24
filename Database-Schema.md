@@ -5,7 +5,15 @@
 ## Tables
 
 ### locations
-[column info here]
+* id: An identification number associated with a significant location/event tracked by Shuttle Tracker
+* tracker_id: An identification number linking a location to a specific vehicle tracker associated with the event, whose id should be found within the "vehicles" table
+* latitude: The latitudinal coordinate of the event's location on the world map
+* longitude: The longitudinal coordinate of the event's location on the world map
+* heading: The compass direction (in degrees) that the vehicle associated with the event is moving towards
+* speed: The speed at which the vehicle associated with the event is moving
+* time: The date/time the event occurred at this location
+* route_id: An identification number linking a location to a specific route id, whose id should be found within the "routes" table
+* created: The date/time the location/event was recorded within Shuttle Tracker
 
 ### messages
 * id: An identification number associated with each message
