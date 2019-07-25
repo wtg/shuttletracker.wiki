@@ -1,6 +1,6 @@
 ## Diagram
 
-[![shuttletracker-database-diagram.png](https://i.postimg.cc/bNPqTK5k/shuttletracker-database-diagram.png)](https://postimg.cc/Thk82Hf3)
+[![Shuttle-Tracker-Database-Diagram.png](https://i.postimg.cc/vZmFXT2C/Shuttle-Tracker-Database-Diagram.png)](https://postimg.cc/Vd2Vkf8F)
 
 ## Tables
 
