@@ -40,7 +40,10 @@
 * points: An array of coordinates used to represent the route on the world map, where each entry in the array is a tuple containing the latitude,longitude of the coordinate (example: [(40.1,33.0),(40.3,33.0),(30.3,33.2)] )
 
 ### routes_stops
-[column info here]
+* id: An identification number associated with each route stop
+* route_id: An identification number linking the route stop to a specific route, whose id should be found within the "routes" table
+* stop_id: An identification number linking the route stop to a specific stop, whose id should be found within the "stops" table
+* order: FILL IN DETAILS
 
 ### stops
 * id: An identification number associated with each shuttle stop
