@@ -43,7 +43,7 @@
 * id: An identification number associated with each route stop
 * route_id: An identification number linking the route stop to a specific route, whose id should be found within the "routes" table
 * stop_id: An identification number linking the route stop to a specific stop, whose id should be found within the "stops" table
-* order: FILL IN DETAILS
+* order: The number stop in which a vehicle will visit on the route (first, second, et cetera)
 
 ### stops
 * id: An identification number associated with each shuttle stop
