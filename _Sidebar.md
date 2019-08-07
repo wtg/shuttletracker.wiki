@@ -1,4 +1,7 @@
 * [Home](../wiki/)
+* [Common Installation Problems](Common-Installation-Problems)
+* [Database Schema](Database-Schema)
+* [Docker Setup Instructions](Docker-Setup-Instructions)
 * [Contibuting](Contibuting)
     * [Code of Conduct](Code-of-Conduct)
     * [Developer Guide](Developer-Guide)
