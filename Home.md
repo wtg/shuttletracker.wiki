@@ -5,10 +5,10 @@ The ShuttleTracker is maintained by the [Web Technologies Group](https://webtech
 ### Contributing 
 
 * [Code of Conduct](https://github.com/wtg/shuttletracker/wiki/Code-of-Conduct)
+* [Developer Guide](https://github.com/wtg/shuttletracker/wiki/Developer-Guide)
 
 ### Project Documentation
 
 * [Common Installation Problems](https://github.com/wtg/shuttletracker/wiki/Common-Installation-Problems)
 * [Database Schema](https://github.com/wtg/shuttletracker/wiki/Database-Schema) 
-* [Developer Guide](https://github.com/wtg/shuttletracker/wiki/Developer-Guide)
 * [Docker Setup Instructions](https://github.com/wtg/shuttletracker/wiki/Docker-Setup-Instructions)
