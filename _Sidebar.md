@@ -2,7 +2,7 @@
 * [Common Installation Problems](Common-Installation-Problems)
 * [Database Schema](Database-Schema)
 * [Docker Setup Instructions](Docker-Setup-Instructions)
-* [Contibuting](Contibuting)
+* [Contibuting](https://github.com/wtg/shuttletracker/blob/master/CONTRIBUTING.md)
     * [Code of Conduct](Code-of-Conduct)
     * [Developer Guide](Developer-Guide)
 * [Front End](Front-End)
