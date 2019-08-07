@@ -1,8 +1,8 @@
 ### Be respectful and inclusive
 **Use inclusive language**. This includes:
-* using gender-neutral or non-gendered language where possible
-* when referring to community members, using their preferred pronouns
-* in general, avoiding any language that could be considered offensive towards marginalized groups
+* Using gender-neutral or non-gendered language where possible
+* When referring to community members, using their preferred pronouns
+* In general, avoiding any language that could be considered offensive towards marginalized groups
 
 **Respect people's differences**. Examples include:
 * Being welcoming towards new members
