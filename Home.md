@@ -6,7 +6,7 @@ The ShuttleTracker is maintained by the [Web Technologies Group](https://webtech
 
 |[Contributing](https://github.com/wtg/shuttletracker/blob/master/CONTRIBUTING.md)   |[Front End](Front-End)  |[Back End](Back-End)   | 
 |:---:|:---:|:---:|
-| Find out more about how to contibute to the ShuttleTracker  | Learn how to navigate the admin panel and how the front end works| Documentation for the back end  |
+| Find out more about how to contribute to the ShuttleTracker  | Learn how to navigate the admin panel and how the front end works| Documentation for the back end  |
 
 
 
