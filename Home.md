@@ -8,6 +8,7 @@ The ShuttleTracker is maintained by the [Web Technologies Group](https://webtech
 
 ### Project Documentation
 
+* [Common Installation Problems](https://github.com/wtg/shuttletracker/wiki/Common-Installation-Problems)
 * [Database Schema](https://github.com/wtg/shuttletracker/wiki/Database-Schema) 
 * [Developer Guide](https://github.com/wtg/shuttletracker/wiki/Developer-Guide)
 * [Docker Setup Instructions](https://github.com/wtg/shuttletracker/wiki/Docker-Setup-Instructions)
