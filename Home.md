@@ -2,10 +2,14 @@
 
 The ShuttleTracker is maintained by the [Web Technologies Group](https://webtech.union.rpi.edu/) of the Rensselaer Union Student Senate. Originally created in 2009, it is one of the longest surviving student-run web projects.
 
-### Contributing 
 
-* [Code of Conduct](https://github.com/wtg/shuttletracker/wiki/Code-of-Conduct)
-* [Developer Guide](https://github.com/wtg/shuttletracker/wiki/Developer-Guide)
+
+|[Contributing](Contributing)   |[Front End](Front-End)  |[Back End](Back-End)   | 
+|:---:|:---:|:---:|
+| Find out more about how to contibute to the ShuttleTracker  | Learn how to navigate the admin panel and how the front end works| Documentation for the back end  |
+
+
+
 
 ### Project Documentation
 
