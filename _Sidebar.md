@@ -6,7 +6,7 @@
     * [Code of Conduct](Code-of-Conduct)
     * [Developer Guide](Developer-Guide)
 * [Front End](Front-End)
-    * [Map](Map)
+    * [Homepage](Homepage)
     * [Schedules](Schedules)
     * [Settings](Settings)
     * [Admin Panel](admin-panel)
