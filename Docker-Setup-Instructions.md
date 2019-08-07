@@ -26,21 +26,26 @@ sudo curl -L https://github.com/docker/compose/releases/download/1.21.2/docker-c
 
 Docker is now fully setup and ready to use!
 
+## Installing Postgres
+**Important Note:** Postgres must be setup to run through a terminal session, i.e. not through a graphical application that runs Postgres on its own.  Otherwise Docker will be unable to recognize the running Postgres server.
+
+If you don't have Postgres installed, see [README.md](https://github.com/wtg/shuttletracker/blob/master/README.md) at the root of the Shuttle Tracker directory for instructions on how to install it.
+* For Linux/WSL users, see instructions 3-4.
+* For macOS users, see instruction 3.
+* For Windows users, see instruction 6.
+
 ## Installing Shuttle Tracker with Docker
 1. Clone or download the Shuttle Tracker repository to your local machine
-2. Open a new terminal session and navigate to the Shuttle Tracker root directory
-3. Run the following command to download Shuttle Tracker dependencies and compile files:
+2. If using Docker Desktop, be sure the application is open so that you have access to Docker commands via terminal.
+3. Open a new terminal session and navigate to the Shuttle Tracker root directory
+4. Run the following command to download Shuttle Tracker dependencies and compile files:
 
 ```
 docker build -t shuttletracker .
 ```
 
-4. Run the following command to start Shuttle Tracker:
+5. Run the following command to start Shuttle Tracker:
 
 ```
 docker run shuttletracker
 ```
-
-**Important notes on using Shuttle Tracker via Docker**:
-* Postgres must be setup to run through a terminal session, i.e. not through a graphical application that runs Postgres on its own.  Otherwise Docker will be unable to recognize the running Postgres server.
-* If using Docker Desktop, be sure the application is open so that you have access to Docker commands via terminal.
