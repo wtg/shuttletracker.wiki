@@ -1,6 +1,6 @@
 
 Problem in Step 14: After installation of npx from browser, terminal gave error 'no command npx found'
-    -One solution is to restart your computer
+* One solution is to restart your computer
 
 Problem in Step 14: After running the given command, the terminal gave three "not found" errors, and one syntax error
 
