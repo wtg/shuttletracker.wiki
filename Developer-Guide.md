@@ -12,9 +12,10 @@
 
 ### Vue Resources
 
-* [Overview of Vue.javascript (wiki page)](https://en.wikipedia.org/wiki/Vue.js)
+* [Overview of Vue.javascript (wiki page)](https://en.wikipedia.org/wiki/Vue.js): it is an open-source JavaScript framework for building user interfaces and single-page applications.
 * [Introduction to Vue.js](https://vuejs.org/v2/guide/)
 * [Tutorialspoint of Vue.js](https://www.tutorialspoint.com/vuejs/index.htm)
+  - [examples](https://www.tutorialspoint.com/vuejs/vuejs_examples.htm) includes two small examples of currency converter and customer details.
 
 ### TypeScript Resources
 * [TypeScript in 5 minutes](https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes.html): a useful startpoint.
