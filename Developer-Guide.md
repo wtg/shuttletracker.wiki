@@ -12,12 +12,11 @@
 
 ### Vue Resources
 
-* <<>>
+* [Overview of Vue.javascript (wiki page)](https://en.wikipedia.org/wiki/Vue.js)
+* [Introduction to Vue.js](https://vuejs.org/v2/guide/)
+* [Tutorialspoint of Vue.js](https://www.tutorialspoint.com/vuejs/index.htm)
 
 ### TypeScript Resources
+* [TypeScript in 5 minutes](https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes.html): a useful startpoint.
+* [Handbook](https://www.typescriptlang.org/docs/handbook/basic-types.html): a inclusive documentation.
 
-* <<>>
-
-### Other Resources
-
-* <<>>
