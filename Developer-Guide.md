@@ -20,4 +20,4 @@
 ### TypeScript Resources
 * [TypeScript in 5 minutes](https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes.html): a useful startpoint.
 * [Handbook](https://www.typescriptlang.org/docs/handbook/basic-types.html): a inclusive documentation.
-
+* [Tutorialspoint of TypeScript](https://www.tutorialspoint.com/typescript/)
