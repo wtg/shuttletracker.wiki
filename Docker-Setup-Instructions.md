@@ -1,4 +1,46 @@
-1. Download docker
-1. Do some technology magic
-1. ???
-1. Profit
+# Installing Shuttle Tracker with Docker
+(Docker installation instructions adapted with love from [Yacs](https://yacs.io/#/contributors/installing_docker?id=system-setup))
+
+## Docker Installation
+
+### macOS/Windows
+Install [Docker Desktop for macOS](https://hub.docker.com/editions/community/docker-ce-desktop-mac) or [Docker Desktop for Windows](https://hub.docker.com/editions/community/docker-ce-desktop-windows). In order to download, you are required to create a free account on Docker's website. Once installed, you must launch the Docker Desktop app in order to use Docker within Terminal. Docker is now fully setup and ready to use!
+
+### Linux
+Open a new terminal session.  Run the following command to install Docker:
+
+```
+curl -fsSL get.docker.com | sudo sh
+```
+Once installed, run the following command to enable Docker under your user account:
+
+```
+sudo usermod -aG docker $USER
+```
+
+After enabling your user account, logout and log back in for the changes to take affect.  Then run the following command to install Docker Compose:
+
+```
+sudo curl -L https://github.com/docker/compose/releases/download/1.21.2/docker-compose-$(uname -s)-$(uname -m) -o /usr/local/bin/docker-compose && sudo chmod +x /usr/local/bin/docker-compose
+```
+
+Docker is now fully setup and ready to use!
+
+## Installing Shuttle Tracker with Docker
+1. Clone or download the Shuttle Tracker repository to your local machine
+2. Open a new terminal session and navigate to the Shuttle Tracker root directory
+3. Run the following command to download Shuttle Tracker dependencies and compile files:
+
+```
+docker build -t shuttletracker .
+```
+
+4. Run the following command to start Shuttle Tracker:
+
+```
+docker run shuttletracker
+```
+
+**Important notes on using Shuttle Tracker via Docker**:
+* Postgres must be setup to run through a terminal session, i.e. not through a graphical application that runs Postgres on its own.  Otherwise Docker will be unable to recognize the running Postgres server.
+* If using Docker Desktop, be sure the application is open so that you have access to Docker commands via terminal.
