@@ -10,7 +10,7 @@
     * [Schedules](Schedules)
     * [Settings](Settings)
     * [Admin Panel](admin-panel)
-* [Docs](docs)
+* [Back End](Back-End)
     * [API](https://godoc.org/github.com/wtg/shuttletracker/api)
     * [Auth](https://godoc.org/github.com/wtg/shuttletracker/auth)
     * [Config](https://godoc.org/github.com/wtg/shuttletracker/config)
