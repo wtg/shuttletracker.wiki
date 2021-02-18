@@ -1,86 +1,49 @@
-Shuttle Tracker has a very dynamic way for administrators to create instances of routes, stops, and vehicles for their application. By navigating to the Shuttle Tracker admin page for example localhost:8080/admin or shuttles.rpi.edu/admin, you will be able to edit the application’s routes stops and vehicles.
+# Admin Panel
+
+Shuttle Tracker allows the manipulation of routes, stops, and vehicles through the admin panel. By navigating to the admin panel at shuttles.rpi.edu/admin, or localhost:8080/admin locally, you can create, edit, and delete routes, stops, and vehicles, as well as set messages to display to users.
+
 
 # Index
 
-[Authentication](#Authentication)
+1. [Authentication](#Authentication)
+2. [Routes](#Routes)
+3. [Stops](#Stops)
+4. [Vehicles](#Vehicles)
+5. [Messages](#Messages)
 
-[Routes](#Routes)
-
-[Stops](#Stops)
-
-[Vehicles](#Vehicles)
-
-[Messages](#Messages)
 
 # Authentication
 
-> Shuttle Tracker currently uses RPI’s student information system (SIS) to verify administrators. An administrator’s RCS ID (RPI Student ID) must first be added to the application on the backend before they are able to login to the admin page. If a user’s RCS ID is listed as an admin and the user logs in through SIS with a valid admin ID, then they will be able to access the admin panel. Shuttle Tracker does not store any user passwords in this way. For more details on how to add administrators to your application see the [Setup Guide](setup-guide#Administrators).
+Shuttle Tracker uses RPI’s Central Authentication System (CAS) to verify administrators. An administrator’s RCS ID must be added to the backend before they are able to login to the admin panel. However, the application does not store any user passwords. For more information on how to add administrators when running the application locally, see the [setup guide](setup-guide#Administrators).
 
 
 # Routes
 
-Through the [admin panel]() admins can create new routes by clicking on the map where the route goes. 
-![Route Creation](https://user-images.githubusercontent.com/6248819/54636061-ef5f7280-4a5b-11e9-9bbe-1645c578ff86.gif)
+In the admin panel, admins can create new shuttle routes by clicking on the map to add points. A route also requires a name, a short description, a color code, a width in pixels, and needs to be enabled or disabled. You can also schedule times during which the route will be active. Routes can also be imported from an existing Shuttle Tracker instance by clicking the "import" button at the bottom of the list of routes and uploading a JSON file.
 
-
-A route also needs the following details:
-
-#### Name:
-> The Name of the route. 
-
-#### Description:
-> A short description of the route.
-
-#### Color:
-> A [hex triplet](https://en.wikipedia.org/wiki/Web_colors#Hex_triplet) color code which will be the color of the line when the route is active.
-
-#### Enabled:
-> If this route is enabled currently.
-
-#### Width:
-> The number of pixels wide a route is on the map.
-
-![Route Details](https://user-images.githubusercontent.com/6248819/54636116-10c05e80-4a5c-11e9-8613-450f6f79964f.png)
-
-
-A route can also be copied from an existing Shuttle Tracker route by pasting its Json format into the text-field at the bottom of the routes creation page. Once a route is submitted it can be seen on the Shuttle Tracker home page. Existing routes can be deleted from the routes admin panel as well.
-
-### Schedules
-
-Once a route is created it can be seen at the top of the routes page and its schedule can be edited.  
-
+![Route Creation](https://user-images.githubusercontent.com/14143296/108431539-fe836800-7210-11eb-96d7-73a3f84ec0e9.png)
 
 
 # Stops
 
-A stop is a location where a shuttle will stop along its route to let people off and on.
+A stop is a location where a shuttle will stop along its route to let passengers on and off. Stops can be created from the admin panel simply by clicking on the map where a stop should be located. A stop requires a name and a short description to help people identify it.
 
-![Stop Creation](https://user-images.githubusercontent.com/6248819/54636161-23d32e80-4a5c-11e9-9784-753237ecdd2c.gif)
-
-Stops can be added from the admin panel simply by clicking on the map where the stop should be located.
-A stop also has a name and description to help people identify it.
-
-Once a stop is submitted, it still needs to be edited further before it is active.
-The stops will be listed at the top of the stops panel and can be updated to include which route they are for and if they are currently enabled.
-
-Once enabled a stop will appear on the shuttle tracker home page.
+![Stop Creation](https://user-images.githubusercontent.com/14143296/108431678-2ffc3380-7211-11eb-8cc1-0ebeb889dfcb.png)
 
 
 # Vehicles
 
-RPI's shuttle's are equipped with iTrak GPS trackers that allow the Shuttle Tracker app to track specific vehicles in live time.
+RPI shuttles are equipped with iTrak GPS devices that allow Shuttle Tracker to track the locations of vehicles in real time. Each vehicle on the application has a tracker ID that corresponds to the shuttle's iTrak device. The current list of active vehicles and their tracker IDs can be found [here](https://shuttles.rpi.edu/vehicles).
 
-Each shuttle has an ID that corresponds with its GPS tracker. The current list of vehicles from the live version of shuttle tracker can be found [here](https://shuttles.rpi.edu/vehicles). From here you can find the current shuttles and their tracking IDs.
+You can create new vehicles from the admin panel by providing a tracker ID, a name, and whether it is enabled or disabled.
 
-You can add new vehicles from the Vehicles panel. A vehicle requires a tracker ID, name, and if the vehicle is enabled or not. Once added the application will request information on the tracker ID you provided and the vehicle will then appear on the map if the data it is available.
+![Vehicle Creation](https://user-images.githubusercontent.com/14143296/108431679-31c5f700-7211-11eb-8f47-222b0f63ecb1.png)
+
 
 # Messages
 
-The Messages panel allows admins to create a notification that will appear directly on the home page. For example this notification can be used to inform users of an outage, or a temporary route change due to weather.
+The admin panel also allows admins to set messages that will appear as notifications to users on the home page. This message is often used to inform users of shuttle outages or route changes. All that is required is a message, an optional link, and whether the message should be visible.
 
-The message can be edited from the Messages panel. All that is needed is a message and if the message should be enabled or not. 
+![Message Creation](https://user-images.githubusercontent.com/14143296/108435022-a0598380-7216-11eb-834b-ce45d3bcaf68.png)
 
 ![Example Notification](https://user-images.githubusercontent.com/6248819/54636176-38172b80-4a5c-11e9-9fd1-62b27b2add58.png)
-
-
-
