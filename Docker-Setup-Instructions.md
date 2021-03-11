@@ -1,4 +1,4 @@
-**# Not Currently supported**
+# Not Currently supported
 
 Note to future devs: with the addition of the shuttle spoofer, the following instructions for Docker are no longer functional. It's possible that the only change necessary is to remove the spoofer folders from the docker ignore file (the docker ignore file is currently set to auto ignore everything unless an exception is made), however this is currently untested.
 
@@ -32,7 +32,7 @@ sudo curl -L https://github.com/docker/compose/releases/download/1.21.2/docker-c
 Docker is now fully setup and ready to use!
 
 ## Installing Postgres
-**Important Note:** Postgres must be setup to run through a terminal session, i.e. not through a graphical application that runs Postgres on its own.  Otherwise Docker will be unable to recognize the running Postgres server.
+**Important Notes:** Postgres must be run through a terminal session, i.e. not through a graphical application that runs Postgres on its own.  Otherwise, Docker will be unable to connect to the Postgres server. If you're on macOS, you may also need to use `host.docker.internal` instead of `localhost` in the Postgres URL in the config file.
 
 If you don't have Postgres installed, see [README.md](https://github.com/wtg/shuttletracker/blob/master/README.md) at the root of the Shuttle Tracker directory for instructions on how to install it.
 * For Linux/WSL users, see instructions 3-4.
