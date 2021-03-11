@@ -32,7 +32,7 @@ sudo curl -L https://github.com/docker/compose/releases/download/1.21.2/docker-c
 Docker is now fully setup and ready to use!
 
 ## Installing Postgres
-**Important Notes:** Postgres must be run through a terminal session, i.e. not through a graphical application that runs Postgres on its own.  Otherwise, Docker will be unable to connect to the Postgres server. If you're on macOS, you may also need to use `host.docker.internal` instead of `localhost` in the Postgres URL in the config file.
+**Important Notes:** Postgres must be run through a terminal session, i.e. not through a graphical application that runs Postgres on its own.  Otherwise, Docker will be unable to connect to the Postgres server.
 
 If you don't have Postgres installed, see [README.md](https://github.com/wtg/shuttletracker/blob/master/README.md) at the root of the Shuttle Tracker directory for instructions on how to install it.
 * For Linux/WSL users, see instructions 3-4.
@@ -54,3 +54,8 @@ docker build -t shuttletracker .
 ```
 docker run shuttletracker
 ```
+
+## Notes for macOS
+- If Docker is having trouble connecting to the Postgres database, try using `host.docker.internal` instead of `localhost` in the Postgres URL in the config file. 
+- If your browser is unable to find the server when navigating to `localhost:8080`, try starting Shuttle Tracker with `docker run -p 8080:8080 shuttletracker`.
+- If your browser indicates that the connection was unexpectedly dropped when navigating to `localhost:8080`, try using `0.0.0.0:8080` for the listen URL in the config file.
